@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Web Development",
+    "category": "Development",
+    "price": 50,
+    "description": "Professional website development",
+    "image": "/images/web.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Graphic Design",
+    "category": "Design",
+    "price": 30,
+    "description": "Creative graphic design services",
+    "image": "/images/design.jpg"
+  }
+]
